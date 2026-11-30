@@ -41,6 +41,7 @@ Creatures have elemental typings, which actually come from the moves. So if a mo
 - ![Turqoise Icon](art/typings/3.png)Turqoise
 - ![Mystery Flavor Icon](art/typings/4.png)Mystery Flavor
 - ![Robot Icon](art/typings/5.png)Robot
+  
 Fire has a 2x multiplier against Green, Green has a 2x multiplier against Water, Water has a 2x multiplier against Fire AND Robot, Robot resists everything by x0.5 (excluding water), and Mystery Flavor takes 2x Damage from everything. 
 
 ## The final goal
