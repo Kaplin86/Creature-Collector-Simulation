@@ -116,3 +116,5 @@ var geneProcessingSamples = {}
 var geneUsingSamples = {}
 var matingGeneSamples = {}
 var readySamples = {}
+
+var playerBox : Array[Agent] = []

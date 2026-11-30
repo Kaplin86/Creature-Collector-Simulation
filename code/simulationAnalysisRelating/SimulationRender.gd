@@ -1,8 +1,10 @@
 extends Control
+class_name SimulationRendererNode
 
 @export var simulationHistory : SimulationHistory
 
-var historyArray : Array
+## The simulation history in array form
+var historyArray : Array 
 var RelevantSpecies : Array[int] = []
 var RelevantSpeciesToData : Dictionary[int,SpeciesDatastore] = {}
 

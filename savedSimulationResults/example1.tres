@@ -1,0 +1,4214 @@
+[gd_resource type="Resource" script_class="SimulationHistory" format=3]
+
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/basicGene.gd" id="1_dyl82"]
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/basicHunt.gd" id="2_8otq5"]
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/matingGene.gd" id="3_cop2c"]
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/nestingGene.gd" id="4_qr5rv"]
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/nestDestroyingGene.gd" id="5_qhn4i"]
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/pickupFoodGene.gd" id="6_7fnel"]
+[ext_resource type="Script" path="res://code/simulation/behaviorGenes/dropOffAtNestGene.gd" id="7_0pksr"]
+[ext_resource type="Script" path="res://code/simulation/SpeciesData.gd" id="8_xndhv"]
+[ext_resource type="Script" path="res://code/simulation/partResource.gd" id="9_abv8i"]
+[ext_resource type="Script" path="res://code/simulationAnalysisRelating/SimulationHistory.gd" id="10_lbe77"]
+
+[sub_resource type="Resource" id="Resource_cv062"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_a6l61"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_hfddq"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_f66ux"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_yamho"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_nyvg7"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_yiypp"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_cv062"), SubResource("Resource_a6l61"), SubResource("Resource_hfddq"), SubResource("Resource_f66ux"), SubResource("Resource_yamho"), SubResource("Resource_nyvg7")])
+
+[sub_resource type="Resource" id="Resource_0qwx4"]
+script = ExtResource("9_abv8i")
+HP = 77
+ATK = 21
+DEF = 30
+SpA = 31
+SpD = 23
+SP = 98
+
+[sub_resource type="Resource" id="Resource_kfdgt"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_xkbsi"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_2itm3"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_lcalo"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_lsmmq"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_0fr5b"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_kfdgt"), SubResource("Resource_xkbsi"), SubResource("Resource_2itm3"), SubResource("Resource_lcalo"), SubResource("Resource_lsmmq")])
+
+[sub_resource type="Resource" id="Resource_gkbwb"]
+script = ExtResource("9_abv8i")
+HP = 96
+ATK = 26
+DEF = 42
+SpA = 28
+SpD = 29
+SP = 96
+
+[sub_resource type="Resource" id="Resource_ktuii"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_h0251"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_sgfsl"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_q1edd"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_c1xre"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_tvt8e"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_0ihg1"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_ktuii"), SubResource("Resource_h0251"), SubResource("Resource_sgfsl"), SubResource("Resource_q1edd"), SubResource("Resource_c1xre"), SubResource("Resource_tvt8e")])
+
+[sub_resource type="Resource" id="Resource_rkqk5"]
+script = ExtResource("9_abv8i")
+HP = 102
+ATK = 31
+DEF = 41
+SpA = 19
+SpD = 28
+SP = 100
+
+[sub_resource type="Resource" id="Resource_061gs"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_j7pu7"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_ltx51"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_xgar2"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_u88tp"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_61ull"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_061gs"), SubResource("Resource_j7pu7"), SubResource("Resource_ltx51"), SubResource("Resource_xgar2"), SubResource("Resource_u88tp")])
+
+[sub_resource type="Resource" id="Resource_vmdr6"]
+script = ExtResource("9_abv8i")
+HP = 103
+ATK = 22
+DEF = 42
+SpA = 28
+SpD = 24
+SP = 91
+
+[sub_resource type="Resource" id="Resource_kuxwr"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_u00sp"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_4uq8u"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_vlw0v"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_ihobm"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_8530c"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_cr7mb"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_kuxwr"), SubResource("Resource_u00sp"), SubResource("Resource_4uq8u"), SubResource("Resource_vlw0v"), SubResource("Resource_ihobm"), SubResource("Resource_8530c")])
+
+[sub_resource type="Resource" id="Resource_1d0ru"]
+script = ExtResource("9_abv8i")
+HP = 95
+ATK = 24
+DEF = 31
+SpA = 31
+SpD = 30
+SP = 104
+
+[sub_resource type="Resource" id="Resource_2cyn2"]
+resource_name = "BasicHuntingGene - 1.72058702160886"
+script = ExtResource("2_8otq5")
+multiplier = 1.7205870216088575
+minimum = -0.04632347725147534
+maximum = 1.0326237208801141
+ageRestriction = 0.19600009180585473
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_54sim"]
+resource_name = "BasicMateGene - 3.11958201729513"
+script = ExtResource("3_cop2c")
+multiplier = 3.1195820172951305
+minimum = -0.12899271421590486
+maximum = 1.042653499420001
+ageRestriction = -0.18612079735709638
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_qrjkl"]
+resource_name = "NestGene - 0.96257400885081"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9625740088508107
+minimum = 0.23903054046637845
+maximum = 0.8860222741900192
+ageRestriction = -0.04467068923830796
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_rm4tx"]
+resource_name = "NestDestroyingGene - 1.02144045274873"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0214404527487335
+minimum = -0.14677644361197223
+maximum = 0.9293297754059823
+ageRestriction = -0.05865006448520449
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_4f3x7"]
+resource_name = "PickupFoodGene - 7.12022450838108"
+script = ExtResource("6_7fnel")
+multiplier = 7.120224508381078
+minimum = 0.0933964286294591
+maximum = 1.042247213687756
+ageRestriction = -0.0069810061428599995
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_qy1lb"]
+resource_name = "DropOffAtNestGene - 0.95642494503021"
+script = ExtResource("7_0pksr")
+multiplier = 0.9564249450302137
+minimum = 0.4940638267628012
+maximum = 0.7481272736389406
+ageRestriction = -0.12171467402444344
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_0n1c4"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 28,
+"DEF": 38,
+"HP": 91,
+"SP": 95,
+"SpA": 34,
+"SpD": 19
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 1
+color = Color(0.6016594, 0.9145138, 1, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_2cyn2"), SubResource("Resource_54sim"), SubResource("Resource_qrjkl"), SubResource("Resource_rm4tx"), SubResource("Resource_4f3x7"), SubResource("Resource_qy1lb")])
+
+[sub_resource type="Resource" id="Resource_8kbil"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 28
+DEF = 38
+SpA = 34
+SpD = 19
+SP = 95
+
+[sub_resource type="Resource" id="Resource_pms2p"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_gj7xj"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_q1lrf"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_k5f5d"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_qflus"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_2mhfe"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_v1hvo"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_pms2p"), SubResource("Resource_gj7xj"), SubResource("Resource_q1lrf"), SubResource("Resource_k5f5d"), SubResource("Resource_qflus"), SubResource("Resource_2mhfe")])
+
+[sub_resource type="Resource" id="Resource_cdji8"]
+script = ExtResource("9_abv8i")
+HP = 77
+ATK = 21
+DEF = 30
+SpA = 31
+SpD = 23
+SP = 98
+
+[sub_resource type="Resource" id="Resource_64dx6"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_s1feq"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_1lw7l"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_5kclv"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_w6y2k"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_ysgt2"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_4sdoj"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_64dx6"), SubResource("Resource_s1feq"), SubResource("Resource_1lw7l"), SubResource("Resource_5kclv"), SubResource("Resource_w6y2k"), SubResource("Resource_ysgt2")])
+
+[sub_resource type="Resource" id="Resource_i6byx"]
+script = ExtResource("9_abv8i")
+HP = 102
+ATK = 31
+DEF = 41
+SpA = 19
+SpD = 28
+SP = 100
+
+[sub_resource type="Resource" id="Resource_hvqvm"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_ydbbp"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_3k2s3"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_ptu6d"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_7qn7j"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_o5nbi"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_hvqvm"), SubResource("Resource_ydbbp"), SubResource("Resource_3k2s3"), SubResource("Resource_ptu6d"), SubResource("Resource_7qn7j")])
+
+[sub_resource type="Resource" id="Resource_5p65g"]
+script = ExtResource("9_abv8i")
+HP = 92
+ATK = 26
+DEF = 47
+SpA = 30
+SpD = 28
+SP = 95
+
+[sub_resource type="Resource" id="Resource_fvqph"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_qusbh"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_5la6c"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_ch1df"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_m7b54"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_qwr0p"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_evtms"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_fvqph"), SubResource("Resource_qusbh"), SubResource("Resource_5la6c"), SubResource("Resource_ch1df"), SubResource("Resource_m7b54"), SubResource("Resource_qwr0p")])
+
+[sub_resource type="Resource" id="Resource_lyvpx"]
+script = ExtResource("9_abv8i")
+HP = 94
+ATK = 25
+DEF = 30
+SpA = 30
+SpD = 30
+SP = 102
+
+[sub_resource type="Resource" id="Resource_eugy4"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_hq653"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_pilft"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_xij1v"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_jifmj"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_iocw5"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_eugy4"), SubResource("Resource_hq653"), SubResource("Resource_pilft"), SubResource("Resource_xij1v"), SubResource("Resource_jifmj")])
+
+[sub_resource type="Resource" id="Resource_scbj7"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 23
+DEF = 42
+SpA = 26
+SpD = 32
+SP = 89
+
+[sub_resource type="Resource" id="Resource_2xhnb"]
+resource_name = "BasicHuntingGene - 1.72058702160886"
+script = ExtResource("2_8otq5")
+multiplier = 1.7205870216088575
+minimum = -0.04632347725147534
+maximum = 1.0326237208801141
+ageRestriction = 0.19600009180585473
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_55eda"]
+resource_name = "BasicMateGene - 3.11958201729513"
+script = ExtResource("3_cop2c")
+multiplier = 3.1195820172951305
+minimum = -0.12899271421590486
+maximum = 1.042653499420001
+ageRestriction = -0.18612079735709638
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_lsted"]
+resource_name = "NestGene - 0.96257400885081"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9625740088508107
+minimum = 0.23903054046637845
+maximum = 0.8860222741900192
+ageRestriction = -0.04467068923830796
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_g8lgg"]
+resource_name = "NestDestroyingGene - 1.02144045274873"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0214404527487335
+minimum = -0.14677644361197223
+maximum = 0.9293297754059823
+ageRestriction = -0.05865006448520449
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_sq506"]
+resource_name = "PickupFoodGene - 7.12022450838108"
+script = ExtResource("6_7fnel")
+multiplier = 7.120224508381078
+minimum = 0.0933964286294591
+maximum = 1.042247213687756
+ageRestriction = -0.0069810061428599995
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_cx2h1"]
+resource_name = "DropOffAtNestGene - 0.95642494503021"
+script = ExtResource("7_0pksr")
+multiplier = 0.9564249450302137
+minimum = 0.4940638267628012
+maximum = 0.7481272736389406
+ageRestriction = -0.12171467402444344
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_5an2i"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 28,
+"DEF": 38,
+"HP": 91,
+"SP": 95,
+"SpA": 34,
+"SpD": 19
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 1
+color = Color(0.6016594, 0.9145138, 1, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_2xhnb"), SubResource("Resource_55eda"), SubResource("Resource_lsted"), SubResource("Resource_g8lgg"), SubResource("Resource_sq506"), SubResource("Resource_cx2h1")])
+
+[sub_resource type="Resource" id="Resource_m2v7g"]
+script = ExtResource("9_abv8i")
+HP = 90
+ATK = 27
+DEF = 38
+SpA = 33
+SpD = 20
+SP = 94
+
+[sub_resource type="Resource" id="Resource_o1c2t"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_5gkmp"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_0w25x"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_j0i8v"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_76xmr"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_imvyx"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_wiikb"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_o1c2t"), SubResource("Resource_5gkmp"), SubResource("Resource_0w25x"), SubResource("Resource_j0i8v"), SubResource("Resource_76xmr"), SubResource("Resource_imvyx")])
+
+[sub_resource type="Resource" id="Resource_pwfsl"]
+script = ExtResource("9_abv8i")
+HP = 76
+ATK = 21
+DEF = 31
+SpA = 30
+SpD = 23
+SP = 98
+
+[sub_resource type="Resource" id="Resource_rjs7t"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_1ac68"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_uqpm3"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_jk5d2"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_m6b8c"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_cfemm"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_bghxm"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_rjs7t"), SubResource("Resource_1ac68"), SubResource("Resource_uqpm3"), SubResource("Resource_jk5d2"), SubResource("Resource_m6b8c"), SubResource("Resource_cfemm")])
+
+[sub_resource type="Resource" id="Resource_6ifh8"]
+script = ExtResource("9_abv8i")
+HP = 102
+ATK = 30
+DEF = 41
+SpA = 19
+SpD = 28
+SP = 98
+
+[sub_resource type="Resource" id="Resource_cxi32"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_yv6ld"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_ndbqe"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_32xlb"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_kkurp"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_mto5s"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_cxi32"), SubResource("Resource_yv6ld"), SubResource("Resource_ndbqe"), SubResource("Resource_32xlb"), SubResource("Resource_kkurp")])
+
+[sub_resource type="Resource" id="Resource_slnt4"]
+script = ExtResource("9_abv8i")
+HP = 92
+ATK = 26
+DEF = 46
+SpA = 31
+SpD = 28
+SP = 94
+
+[sub_resource type="Resource" id="Resource_blxp1"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_7ycb4"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_ywvj4"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_lme0e"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_0hub7"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_vhtck"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_6vnvn"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_blxp1"), SubResource("Resource_7ycb4"), SubResource("Resource_ywvj4"), SubResource("Resource_lme0e"), SubResource("Resource_0hub7"), SubResource("Resource_vhtck")])
+
+[sub_resource type="Resource" id="Resource_5ragy"]
+script = ExtResource("9_abv8i")
+HP = 94
+ATK = 25
+DEF = 30
+SpA = 30
+SpD = 30
+SP = 102
+
+[sub_resource type="Resource" id="Resource_06wsx"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_vsbxk"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_jlkxv"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_p603r"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_ahkom"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_nv0ow"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_06wsx"), SubResource("Resource_vsbxk"), SubResource("Resource_jlkxv"), SubResource("Resource_p603r"), SubResource("Resource_ahkom")])
+
+[sub_resource type="Resource" id="Resource_cxq8s"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 23
+DEF = 42
+SpA = 26
+SpD = 32
+SP = 89
+
+[sub_resource type="Resource" id="Resource_u0ash"]
+resource_name = "BasicHuntingGene - 1.72058702160886"
+script = ExtResource("2_8otq5")
+multiplier = 1.7205870216088575
+minimum = -0.04632347725147534
+maximum = 1.0326237208801141
+ageRestriction = 0.19600009180585473
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_otva0"]
+resource_name = "BasicMateGene - 3.11958201729513"
+script = ExtResource("3_cop2c")
+multiplier = 3.1195820172951305
+minimum = -0.12899271421590486
+maximum = 1.042653499420001
+ageRestriction = -0.18612079735709638
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_v2y2x"]
+resource_name = "NestGene - 0.96257400885081"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9625740088508107
+minimum = 0.23903054046637845
+maximum = 0.8860222741900192
+ageRestriction = -0.04467068923830796
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_gj0m6"]
+resource_name = "NestDestroyingGene - 1.02144045274873"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0214404527487335
+minimum = -0.14677644361197223
+maximum = 0.9293297754059823
+ageRestriction = -0.05865006448520449
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_vgn0h"]
+resource_name = "PickupFoodGene - 7.12022450838108"
+script = ExtResource("6_7fnel")
+multiplier = 7.120224508381078
+minimum = 0.0933964286294591
+maximum = 1.042247213687756
+ageRestriction = -0.0069810061428599995
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_u4f6j"]
+resource_name = "DropOffAtNestGene - 0.95642494503021"
+script = ExtResource("7_0pksr")
+multiplier = 0.9564249450302137
+minimum = 0.4940638267628012
+maximum = 0.7481272736389406
+ageRestriction = -0.12171467402444344
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_obnbg"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 28,
+"DEF": 38,
+"HP": 91,
+"SP": 95,
+"SpA": 34,
+"SpD": 19
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 1
+color = Color(0.6016594, 0.9145138, 1, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_u0ash"), SubResource("Resource_otva0"), SubResource("Resource_v2y2x"), SubResource("Resource_gj0m6"), SubResource("Resource_vgn0h"), SubResource("Resource_u4f6j")])
+
+[sub_resource type="Resource" id="Resource_cf6rm"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 29
+DEF = 41
+SpA = 35
+SpD = 20
+SP = 94
+
+[sub_resource type="Resource" id="Resource_yoc1m"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_fmb3w"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_ss2ht"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_8e3a6"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_d5whr"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_14knu"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_1lb51"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_yoc1m"), SubResource("Resource_fmb3w"), SubResource("Resource_ss2ht"), SubResource("Resource_8e3a6"), SubResource("Resource_d5whr"), SubResource("Resource_14knu")])
+
+[sub_resource type="Resource" id="Resource_ymiyd"]
+script = ExtResource("9_abv8i")
+HP = 101
+ATK = 30
+DEF = 41
+SpA = 20
+SpD = 28
+SP = 99
+
+[sub_resource type="Resource" id="Resource_ns0yf"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_48rf5"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_klutq"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_s0428"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_ghvpa"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_jxxlr"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_ns0yf"), SubResource("Resource_48rf5"), SubResource("Resource_klutq"), SubResource("Resource_s0428"), SubResource("Resource_ghvpa")])
+
+[sub_resource type="Resource" id="Resource_sc3er"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 26
+DEF = 46
+SpA = 30
+SpD = 29
+SP = 92
+
+[sub_resource type="Resource" id="Resource_vdjem"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_7qxsl"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_7hy6x"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_jd3on"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_pe67w"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_slog2"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_8e6bu"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_vdjem"), SubResource("Resource_7qxsl"), SubResource("Resource_7hy6x"), SubResource("Resource_jd3on"), SubResource("Resource_pe67w"), SubResource("Resource_slog2")])
+
+[sub_resource type="Resource" id="Resource_dqce2"]
+script = ExtResource("9_abv8i")
+HP = 94
+ATK = 25
+DEF = 31
+SpA = 30
+SpD = 30
+SP = 101
+
+[sub_resource type="Resource" id="Resource_hkx0y"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_7spuy"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_0n8qr"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_thhg8"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_g84qk"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_7jbfr"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_hkx0y"), SubResource("Resource_7spuy"), SubResource("Resource_0n8qr"), SubResource("Resource_thhg8"), SubResource("Resource_g84qk")])
+
+[sub_resource type="Resource" id="Resource_cqwqm"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 23
+DEF = 42
+SpA = 26
+SpD = 32
+SP = 89
+
+[sub_resource type="Resource" id="Resource_ya5lw"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_m0ava"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_i16bo"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_dapfg"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_omxco"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_12m6x"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_so1nf"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_ya5lw"), SubResource("Resource_m0ava"), SubResource("Resource_i16bo"), SubResource("Resource_dapfg"), SubResource("Resource_omxco"), SubResource("Resource_12m6x")])
+
+[sub_resource type="Resource" id="Resource_3lky2"]
+script = ExtResource("9_abv8i")
+HP = 76
+ATK = 22
+DEF = 32
+SpA = 31
+SpD = 23
+SP = 97
+
+[sub_resource type="Resource" id="Resource_ouhs6"]
+resource_name = "BasicHuntingGene - 1.57011470821875"
+script = ExtResource("2_8otq5")
+multiplier = 1.5701147082187537
+minimum = 0.18188476593675557
+maximum = 1.1557255771790131
+ageRestriction = -0.20793191120753135
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_34obg"]
+resource_name = "BasicMateGene - 2.88233714623013"
+script = ExtResource("3_cop2c")
+multiplier = 2.882337146230128
+minimum = 0.22097496033999228
+maximum = 0.9372507829680227
+ageRestriction = 0.13301330974101389
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_ekugh"]
+resource_name = "NestGene - 0.75019058338648"
+script = ExtResource("4_qr5rv")
+multiplier = 0.7501905833864833
+minimum = 0.008405307353899855
+maximum = 0.7656059131153586
+ageRestriction = 0.06888318448281823
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_q73wb"]
+resource_name = "NestDestroyingGene - 1.11753102582258"
+script = ExtResource("5_qhn4i")
+multiplier = 1.1175310258225792
+minimum = 0.3850919188480898
+maximum = 0.9125009921353584
+ageRestriction = 0.1112583125166997
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_y68h5"]
+resource_name = "PickupFoodGene - 6.83639948866596"
+script = ExtResource("6_7fnel")
+multiplier = 6.836399488665958
+minimum = -0.13958981087034006
+maximum = 1.4583550124357871
+ageRestriction = 0.23391662874932864
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_ulu7p"]
+resource_name = "DropOffAtNestGene - 1.23967004537139"
+script = ExtResource("7_0pksr")
+multiplier = 1.239670045371394
+minimum = 0.5070341607959983
+maximum = 0.8199881854674013
+ageRestriction = 0.26163281934993926
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_xwe6t"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 26,
+"DEF": 50,
+"HP": 88,
+"SP": 95,
+"SpA": 30,
+"SpD": 26
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["SpD", "SP", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+color = Color(0.7310095, 1, 0.9216919, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_ouhs6"), SubResource("Resource_34obg"), SubResource("Resource_ekugh"), SubResource("Resource_q73wb"), SubResource("Resource_y68h5"), SubResource("Resource_ulu7p")])
+
+[sub_resource type="Resource" id="Resource_pih8u"]
+script = ExtResource("9_abv8i")
+HP = 88
+ATK = 26
+DEF = 50
+SpA = 30
+SpD = 26
+SP = 95
+
+[sub_resource type="Resource" id="Resource_8rqhq"]
+resource_name = "BasicHuntingGene - 1.72058702160886"
+script = ExtResource("2_8otq5")
+multiplier = 1.7205870216088575
+minimum = -0.04632347725147534
+maximum = 1.0326237208801141
+ageRestriction = 0.19600009180585473
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_efmte"]
+resource_name = "BasicMateGene - 3.11958201729513"
+script = ExtResource("3_cop2c")
+multiplier = 3.1195820172951305
+minimum = -0.12899271421590486
+maximum = 1.042653499420001
+ageRestriction = -0.18612079735709638
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_84ypw"]
+resource_name = "NestGene - 0.96257400885081"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9625740088508107
+minimum = 0.23903054046637845
+maximum = 0.8860222741900192
+ageRestriction = -0.04467068923830796
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_i2fok"]
+resource_name = "NestDestroyingGene - 1.02144045274873"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0214404527487335
+minimum = -0.14677644361197223
+maximum = 0.9293297754059823
+ageRestriction = -0.05865006448520449
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_3d1g6"]
+resource_name = "PickupFoodGene - 7.12022450838108"
+script = ExtResource("6_7fnel")
+multiplier = 7.120224508381078
+minimum = 0.0933964286294591
+maximum = 1.042247213687756
+ageRestriction = -0.0069810061428599995
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_b33ey"]
+resource_name = "DropOffAtNestGene - 0.95642494503021"
+script = ExtResource("7_0pksr")
+multiplier = 0.9564249450302137
+minimum = 0.4940638267628012
+maximum = 0.7481272736389406
+ageRestriction = -0.12171467402444344
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_i1nxf"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 28,
+"DEF": 38,
+"HP": 91,
+"SP": 95,
+"SpA": 34,
+"SpD": 19
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 1
+color = Color(0.6016594, 0.9145138, 1, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_8rqhq"), SubResource("Resource_efmte"), SubResource("Resource_84ypw"), SubResource("Resource_i2fok"), SubResource("Resource_3d1g6"), SubResource("Resource_b33ey")])
+
+[sub_resource type="Resource" id="Resource_2nsrr"]
+script = ExtResource("9_abv8i")
+HP = 89
+ATK = 33
+DEF = 37
+SpA = 36
+SpD = 20
+SP = 89
+
+[sub_resource type="Resource" id="Resource_you35"]
+resource_name = "BasicHuntingGene - 1.49728953956588"
+script = ExtResource("2_8otq5")
+multiplier = 1.497289539565879
+minimum = 0.028041651487900845
+maximum = 1.0642716201211937
+ageRestriction = 0.06324099409868389
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_rtcgi"]
+resource_name = "BasicMateGene - 2.74133224171927"
+script = ExtResource("3_cop2c")
+multiplier = 2.741332241719272
+minimum = -0.18708785547029266
+maximum = 0.9520902118125618
+ageRestriction = -0.13538925990860806
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_al6t6"]
+resource_name = "NestGene - 1.09062057625651"
+script = ExtResource("4_qr5rv")
+multiplier = 1.0906205762565064
+minimum = 0.047661520662213464
+maximum = 0.6366456145151191
+ageRestriction = 0.29663206604220066
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_5n6v4"]
+resource_name = "NestDestroyingGene - 0.83862288103056"
+script = ExtResource("5_qhn4i")
+multiplier = 0.8386228810305624
+minimum = 0.2441858803424325
+maximum = 1.2013779789360899
+ageRestriction = -0.013809070897894293
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_p85cw"]
+resource_name = "PickupFoodGene - 7.02410084682068"
+script = ExtResource("6_7fnel")
+multiplier = 7.024100846820677
+minimum = 0.040705058335247804
+maximum = 0.660967464822837
+ageRestriction = 0.013142146078505404
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_4nnrx"]
+resource_name = "DropOffAtNestGene - 1.01851296973191"
+script = ExtResource("7_0pksr")
+multiplier = 1.0185129697319133
+minimum = 0.6466957678087674
+maximum = 0.7495703445011079
+ageRestriction = 0.040172712931055135
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_uiq8m"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 53,
+"HP": 101,
+"SP": 104,
+"SpA": 26,
+"SpD": 27
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+diet = 2
+color = Color(1, 0.9427573, 0.9431602, 1)
+typings = Array[int]([4])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_you35"), SubResource("Resource_rtcgi"), SubResource("Resource_al6t6"), SubResource("Resource_5n6v4"), SubResource("Resource_p85cw"), SubResource("Resource_4nnrx")])
+
+[sub_resource type="Resource" id="Resource_ynnxw"]
+script = ExtResource("9_abv8i")
+HP = 101
+ATK = 24
+DEF = 53
+SpA = 26
+SpD = 27
+SP = 104
+
+[sub_resource type="Resource" id="Resource_2faq7"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_p6n80"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_3fc5u"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_m1sjf"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_b3np4"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_a5i4h"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_gaddm"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_2faq7"), SubResource("Resource_p6n80"), SubResource("Resource_3fc5u"), SubResource("Resource_m1sjf"), SubResource("Resource_b3np4"), SubResource("Resource_a5i4h")])
+
+[sub_resource type="Resource" id="Resource_ryv7i"]
+script = ExtResource("9_abv8i")
+HP = 101
+ATK = 30
+DEF = 41
+SpA = 20
+SpD = 29
+SP = 98
+
+[sub_resource type="Resource" id="Resource_wjpyf"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_sd6ir"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_27g7x"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_8jbbm"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_yw5fn"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_rnxhn"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_wjpyf"), SubResource("Resource_sd6ir"), SubResource("Resource_27g7x"), SubResource("Resource_8jbbm"), SubResource("Resource_yw5fn")])
+
+[sub_resource type="Resource" id="Resource_dbnb4"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 25
+DEF = 45
+SpA = 30
+SpD = 29
+SP = 92
+
+[sub_resource type="Resource" id="Resource_eieyr"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_bgr4k"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_k7t57"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_sadpn"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_62bw8"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_tiijf"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_syx0c"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_eieyr"), SubResource("Resource_bgr4k"), SubResource("Resource_k7t57"), SubResource("Resource_sadpn"), SubResource("Resource_62bw8"), SubResource("Resource_tiijf")])
+
+[sub_resource type="Resource" id="Resource_yuhak"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 25
+DEF = 30
+SpA = 30
+SpD = 30
+SP = 101
+
+[sub_resource type="Resource" id="Resource_ln2xs"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_pyeq3"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_tcfif"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_h26e1"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_wtqs1"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_mv2vg"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_ln2xs"), SubResource("Resource_pyeq3"), SubResource("Resource_tcfif"), SubResource("Resource_h26e1"), SubResource("Resource_wtqs1")])
+
+[sub_resource type="Resource" id="Resource_ct702"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 21
+DEF = 41
+SpA = 26
+SpD = 32
+SP = 88
+
+[sub_resource type="Resource" id="Resource_fprky"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_hcywp"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_8ssks"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_cwgg1"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_cfxie"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_hmuyr"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_ij6ll"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_fprky"), SubResource("Resource_hcywp"), SubResource("Resource_8ssks"), SubResource("Resource_cwgg1"), SubResource("Resource_cfxie"), SubResource("Resource_hmuyr")])
+
+[sub_resource type="Resource" id="Resource_77nee"]
+script = ExtResource("9_abv8i")
+HP = 75
+ATK = 22
+DEF = 32
+SpA = 30
+SpD = 23
+SP = 98
+
+[sub_resource type="Resource" id="Resource_yq0sv"]
+resource_name = "BasicHuntingGene - 1.57011470821875"
+script = ExtResource("2_8otq5")
+multiplier = 1.5701147082187537
+minimum = 0.18188476593675557
+maximum = 1.1557255771790131
+ageRestriction = -0.20793191120753135
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_hqqd5"]
+resource_name = "BasicMateGene - 2.88233714623013"
+script = ExtResource("3_cop2c")
+multiplier = 2.882337146230128
+minimum = 0.22097496033999228
+maximum = 0.9372507829680227
+ageRestriction = 0.13301330974101389
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_a0yik"]
+resource_name = "NestGene - 0.75019058338648"
+script = ExtResource("4_qr5rv")
+multiplier = 0.7501905833864833
+minimum = 0.008405307353899855
+maximum = 0.7656059131153586
+ageRestriction = 0.06888318448281823
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_3sky2"]
+resource_name = "NestDestroyingGene - 1.11753102582258"
+script = ExtResource("5_qhn4i")
+multiplier = 1.1175310258225792
+minimum = 0.3850919188480898
+maximum = 0.9125009921353584
+ageRestriction = 0.1112583125166997
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_s2dug"]
+resource_name = "PickupFoodGene - 6.83639948866596"
+script = ExtResource("6_7fnel")
+multiplier = 6.836399488665958
+minimum = -0.13958981087034006
+maximum = 1.4583550124357871
+ageRestriction = 0.23391662874932864
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_w4fp4"]
+resource_name = "DropOffAtNestGene - 1.23967004537139"
+script = ExtResource("7_0pksr")
+multiplier = 1.239670045371394
+minimum = 0.5070341607959983
+maximum = 0.8199881854674013
+ageRestriction = 0.26163281934993926
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_xkfp6"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 26,
+"DEF": 50,
+"HP": 88,
+"SP": 95,
+"SpA": 30,
+"SpD": 26
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["SpD", "SP", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+color = Color(0.7310095, 1, 0.9216919, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_yq0sv"), SubResource("Resource_hqqd5"), SubResource("Resource_a0yik"), SubResource("Resource_3sky2"), SubResource("Resource_s2dug"), SubResource("Resource_w4fp4")])
+
+[sub_resource type="Resource" id="Resource_6w0oc"]
+script = ExtResource("9_abv8i")
+HP = 87
+ATK = 27
+DEF = 46
+SpA = 32
+SpD = 29
+SP = 92
+
+[sub_resource type="Resource" id="Resource_t56dg"]
+resource_name = "BasicHuntingGene - 1.49728953956588"
+script = ExtResource("2_8otq5")
+multiplier = 1.497289539565879
+minimum = 0.028041651487900845
+maximum = 1.0642716201211937
+ageRestriction = 0.06324099409868389
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_cl8jp"]
+resource_name = "BasicMateGene - 2.74133224171927"
+script = ExtResource("3_cop2c")
+multiplier = 2.741332241719272
+minimum = -0.18708785547029266
+maximum = 0.9520902118125618
+ageRestriction = -0.13538925990860806
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_uksjb"]
+resource_name = "NestGene - 1.09062057625651"
+script = ExtResource("4_qr5rv")
+multiplier = 1.0906205762565064
+minimum = 0.047661520662213464
+maximum = 0.6366456145151191
+ageRestriction = 0.29663206604220066
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_p0h2l"]
+resource_name = "NestDestroyingGene - 0.83862288103056"
+script = ExtResource("5_qhn4i")
+multiplier = 0.8386228810305624
+minimum = 0.2441858803424325
+maximum = 1.2013779789360899
+ageRestriction = -0.013809070897894293
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_lnq1n"]
+resource_name = "PickupFoodGene - 7.02410084682068"
+script = ExtResource("6_7fnel")
+multiplier = 7.024100846820677
+minimum = 0.040705058335247804
+maximum = 0.660967464822837
+ageRestriction = 0.013142146078505404
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_p0w2s"]
+resource_name = "DropOffAtNestGene - 1.01851296973191"
+script = ExtResource("7_0pksr")
+multiplier = 1.0185129697319133
+minimum = 0.6466957678087674
+maximum = 0.7495703445011079
+ageRestriction = 0.040172712931055135
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_umftj"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 53,
+"HP": 101,
+"SP": 104,
+"SpA": 26,
+"SpD": 27
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+diet = 2
+color = Color(1, 0.9427573, 0.9431602, 1)
+typings = Array[int]([4])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_t56dg"), SubResource("Resource_cl8jp"), SubResource("Resource_uksjb"), SubResource("Resource_p0h2l"), SubResource("Resource_lnq1n"), SubResource("Resource_p0w2s")])
+
+[sub_resource type="Resource" id="Resource_8ukr3"]
+script = ExtResource("9_abv8i")
+HP = 97
+ATK = 24
+DEF = 52
+SpA = 25
+SpD = 28
+SP = 107
+
+[sub_resource type="Resource" id="Resource_c0077"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_185ko"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_dkqa1"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_jmu64"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_hkip0"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_8uk23"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_0a22n"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_c0077"), SubResource("Resource_185ko"), SubResource("Resource_dkqa1"), SubResource("Resource_jmu64"), SubResource("Resource_hkip0"), SubResource("Resource_8uk23")])
+
+[sub_resource type="Resource" id="Resource_5fj4o"]
+script = ExtResource("9_abv8i")
+HP = 98
+ATK = 31
+DEF = 43
+SpA = 23
+SpD = 28
+SP = 95
+
+[sub_resource type="Resource" id="Resource_i2yjg"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_4k1g1"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_k8rn8"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_agmrc"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_5pp0f"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_k17yf"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_i2yjg"), SubResource("Resource_4k1g1"), SubResource("Resource_k8rn8"), SubResource("Resource_agmrc"), SubResource("Resource_5pp0f")])
+
+[sub_resource type="Resource" id="Resource_2afhv"]
+script = ExtResource("9_abv8i")
+HP = 91
+ATK = 25
+DEF = 45
+SpA = 30
+SpD = 29
+SP = 93
+
+[sub_resource type="Resource" id="Resource_uxs4g"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_mb5f7"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_a4hkg"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_km6yu"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_l0hfv"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_wk8uh"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_tgqsl"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_uxs4g"), SubResource("Resource_mb5f7"), SubResource("Resource_a4hkg"), SubResource("Resource_km6yu"), SubResource("Resource_l0hfv"), SubResource("Resource_wk8uh")])
+
+[sub_resource type="Resource" id="Resource_h3sqj"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 25
+DEF = 31
+SpA = 31
+SpD = 30
+SP = 101
+
+[sub_resource type="Resource" id="Resource_f35lu"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_iw3jn"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_j6ij0"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_mi2xp"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_es148"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_g38pg"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_f35lu"), SubResource("Resource_iw3jn"), SubResource("Resource_j6ij0"), SubResource("Resource_mi2xp"), SubResource("Resource_es148")])
+
+[sub_resource type="Resource" id="Resource_upgqk"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 23
+DEF = 41
+SpA = 26
+SpD = 30
+SP = 89
+
+[sub_resource type="Resource" id="Resource_hprdb"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_nousj"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_6cpjf"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_hsaam"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_aecru"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_klidr"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_14bxq"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_hprdb"), SubResource("Resource_nousj"), SubResource("Resource_6cpjf"), SubResource("Resource_hsaam"), SubResource("Resource_aecru"), SubResource("Resource_klidr")])
+
+[sub_resource type="Resource" id="Resource_napjr"]
+script = ExtResource("9_abv8i")
+HP = 76
+ATK = 23
+DEF = 32
+SpA = 30
+SpD = 23
+SP = 98
+
+[sub_resource type="Resource" id="Resource_fcoya"]
+resource_name = "BasicHuntingGene - 1.57011470821875"
+script = ExtResource("2_8otq5")
+multiplier = 1.5701147082187537
+minimum = 0.18188476593675557
+maximum = 1.1557255771790131
+ageRestriction = -0.20793191120753135
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_yntug"]
+resource_name = "BasicMateGene - 2.88233714623013"
+script = ExtResource("3_cop2c")
+multiplier = 2.882337146230128
+minimum = 0.22097496033999228
+maximum = 0.9372507829680227
+ageRestriction = 0.13301330974101389
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_custg"]
+resource_name = "NestGene - 0.75019058338648"
+script = ExtResource("4_qr5rv")
+multiplier = 0.7501905833864833
+minimum = 0.008405307353899855
+maximum = 0.7656059131153586
+ageRestriction = 0.06888318448281823
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_mi3oc"]
+resource_name = "NestDestroyingGene - 1.11753102582258"
+script = ExtResource("5_qhn4i")
+multiplier = 1.1175310258225792
+minimum = 0.3850919188480898
+maximum = 0.9125009921353584
+ageRestriction = 0.1112583125166997
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_31e1j"]
+resource_name = "PickupFoodGene - 6.83639948866596"
+script = ExtResource("6_7fnel")
+multiplier = 6.836399488665958
+minimum = -0.13958981087034006
+maximum = 1.4583550124357871
+ageRestriction = 0.23391662874932864
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_0nf0f"]
+resource_name = "DropOffAtNestGene - 1.23967004537139"
+script = ExtResource("7_0pksr")
+multiplier = 1.239670045371394
+minimum = 0.5070341607959983
+maximum = 0.8199881854674013
+ageRestriction = 0.26163281934993926
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_atep1"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 26,
+"DEF": 50,
+"HP": 88,
+"SP": 95,
+"SpA": 30,
+"SpD": 26
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["SpD", "SP", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+color = Color(0.7310095, 1, 0.9216919, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_fcoya"), SubResource("Resource_yntug"), SubResource("Resource_custg"), SubResource("Resource_mi3oc"), SubResource("Resource_31e1j"), SubResource("Resource_0nf0f")])
+
+[sub_resource type="Resource" id="Resource_soici"]
+script = ExtResource("9_abv8i")
+HP = 88
+ATK = 29
+DEF = 45
+SpA = 32
+SpD = 28
+SP = 91
+
+[sub_resource type="Resource" id="Resource_05883"]
+resource_name = "BasicHuntingGene - 1.49728953956588"
+script = ExtResource("2_8otq5")
+multiplier = 1.497289539565879
+minimum = 0.028041651487900845
+maximum = 1.0642716201211937
+ageRestriction = 0.06324099409868389
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_87x6k"]
+resource_name = "BasicMateGene - 2.74133224171927"
+script = ExtResource("3_cop2c")
+multiplier = 2.741332241719272
+minimum = -0.18708785547029266
+maximum = 0.9520902118125618
+ageRestriction = -0.13538925990860806
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_5puxf"]
+resource_name = "NestGene - 1.09062057625651"
+script = ExtResource("4_qr5rv")
+multiplier = 1.0906205762565064
+minimum = 0.047661520662213464
+maximum = 0.6366456145151191
+ageRestriction = 0.29663206604220066
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_06cx7"]
+resource_name = "NestDestroyingGene - 0.83862288103056"
+script = ExtResource("5_qhn4i")
+multiplier = 0.8386228810305624
+minimum = 0.2441858803424325
+maximum = 1.2013779789360899
+ageRestriction = -0.013809070897894293
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_coydg"]
+resource_name = "PickupFoodGene - 7.02410084682068"
+script = ExtResource("6_7fnel")
+multiplier = 7.024100846820677
+minimum = 0.040705058335247804
+maximum = 0.660967464822837
+ageRestriction = 0.013142146078505404
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_44rxr"]
+resource_name = "DropOffAtNestGene - 1.01851296973191"
+script = ExtResource("7_0pksr")
+multiplier = 1.0185129697319133
+minimum = 0.6466957678087674
+maximum = 0.7495703445011079
+ageRestriction = 0.040172712931055135
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_t3cl7"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 53,
+"HP": 101,
+"SP": 104,
+"SpA": 26,
+"SpD": 27
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+diet = 2
+color = Color(1, 0.9427573, 0.9431602, 1)
+typings = Array[int]([4])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_05883"), SubResource("Resource_87x6k"), SubResource("Resource_5puxf"), SubResource("Resource_06cx7"), SubResource("Resource_coydg"), SubResource("Resource_44rxr")])
+
+[sub_resource type="Resource" id="Resource_g3amt"]
+script = ExtResource("9_abv8i")
+HP = 95
+ATK = 21
+DEF = 53
+SpA = 26
+SpD = 27
+SP = 106
+
+[sub_resource type="Resource" id="Resource_77oaj"]
+resource_name = "BasicHuntingGene - 1.31972541656731"
+script = ExtResource("2_8otq5")
+multiplier = 1.3197254165673122
+minimum = 0.2375528802144097
+maximum = 1.0456854127548707
+ageRestriction = -0.0394452069149733
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_4ifso"]
+resource_name = "BasicMateGene - 3.04337069157526"
+script = ExtResource("3_cop2c")
+multiplier = 3.043370691575255
+minimum = -0.07086975824548501
+maximum = 0.8157614403595771
+ageRestriction = -0.3862451816124562
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_g6w8c"]
+resource_name = "NestGene - 1.15080826987728"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1508082698772784
+minimum = -0.20759995537459425
+maximum = 0.8786137029113827
+ageRestriction = 0.37783625630429585
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_36qd3"]
+resource_name = "NestDestroyingGene - 1.15143079231619"
+script = ExtResource("5_qhn4i")
+multiplier = 1.1514307923161917
+minimum = -0.04985857489059371
+maximum = 1.1254644191074241
+ageRestriction = -0.4515855441283452
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_qke3r"]
+resource_name = "PickupFoodGene - 7.07079775105343"
+script = ExtResource("6_7fnel")
+multiplier = 7.070797751053432
+minimum = 0.10772072150866205
+maximum = 0.995512530783673
+ageRestriction = -0.008227971902989198
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_b0o5i"]
+resource_name = "DropOffAtNestGene - 1.06265940123458"
+script = ExtResource("7_0pksr")
+multiplier = 1.0626594012345763
+minimum = 0.5660238696180092
+maximum = 1.1032401725118863
+ageRestriction = -0.15188956373522228
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_yawfn"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 33,
+"HP": 69,
+"SP": 94,
+"SpA": 27,
+"SpD": 19
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.33729738, 0.55254036, 1, 1)
+typings = Array[int]([4])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_77oaj"), SubResource("Resource_4ifso"), SubResource("Resource_g6w8c"), SubResource("Resource_36qd3"), SubResource("Resource_qke3r"), SubResource("Resource_b0o5i")])
+
+[sub_resource type="Resource" id="Resource_j8ua6"]
+script = ExtResource("9_abv8i")
+HP = 73
+ATK = 21
+DEF = 32
+SpA = 27
+SpD = 21
+SP = 96
+
+[sub_resource type="Resource" id="Resource_euh3s"]
+resource_name = "BasicMateGene - 3.10880094255777"
+script = ExtResource("3_cop2c")
+multiplier = 3.108800942557768
+minimum = -0.09679626522193349
+maximum = 0.9481920033919714
+ageRestriction = 0.10460532865414093
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_cpnbr"]
+resource_name = "NestGene - 0.96390949461585"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9639094946158475
+minimum = 0.0379252329597522
+maximum = 0.9862659451697957
+ageRestriction = -0.06118624559153364
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_lgx1j"]
+resource_name = "NestDestroyingGene - 0.74905013205851"
+script = ExtResource("5_qhn4i")
+multiplier = 0.7490501320585117
+minimum = 0.02678110567823052
+maximum = 0.846746676069465
+ageRestriction = 0.014304531393571213
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_mgge1"]
+resource_name = "PickupFoodGene - 7.01447630489746"
+script = ExtResource("6_7fnel")
+multiplier = 7.014476304897464
+minimum = 0.011161497392990882
+maximum = 0.9386916871597579
+ageRestriction = 0.0110867602397762
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_jx2dd"]
+resource_name = "DropOffAtNestGene - 1.04255954017727"
+script = ExtResource("7_0pksr")
+multiplier = 1.0425595401772703
+minimum = 0.8847044084415385
+maximum = 0.9732741517550427
+ageRestriction = -0.13636211905727785
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_0thxt"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 44,
+"HP": 101,
+"SP": 101,
+"SpA": 24,
+"SpD": 27
+})
+originParts = [Array[String](["ATK", "SpA", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.81736726, 0.6215744, 1)
+typings = Array[int]([0])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_euh3s"), SubResource("Resource_cpnbr"), SubResource("Resource_lgx1j"), SubResource("Resource_mgge1"), SubResource("Resource_jx2dd")])
+
+[sub_resource type="Resource" id="Resource_nxpri"]
+script = ExtResource("9_abv8i")
+HP = 92
+ATK = 25
+DEF = 45
+SpA = 30
+SpD = 29
+SP = 93
+
+[sub_resource type="Resource" id="Resource_btvna"]
+resource_name = "BasicHuntingGene - 1.83439292967912"
+script = ExtResource("2_8otq5")
+multiplier = 1.8343929296791246
+minimum = 0.06399649412449959
+maximum = 1.2835999922204053
+ageRestriction = 0.20607942784129202
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_q0gpb"]
+resource_name = "BasicMateGene - 3.12313339003619"
+script = ExtResource("3_cop2c")
+multiplier = 3.1231333900361857
+minimum = 0.047048305573805904
+maximum = 0.9020817286637786
+ageRestriction = -0.3379474337385887
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_v5wt4"]
+resource_name = "NestGene - 0.93537269980016"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9353726998001565
+minimum = 0.04782442205672263
+maximum = 0.9557397580070569
+ageRestriction = 0.1740624261869677
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_hdigb"]
+resource_name = "NestDestroyingGene - 0.91570438096267"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9157043809626679
+minimum = -0.03215372741863669
+maximum = 1.0751677372582569
+ageRestriction = -0.28027379839635974
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_jy68v"]
+resource_name = "PickupFoodGene - 7.38433061554522"
+script = ExtResource("6_7fnel")
+multiplier = 7.384330615545217
+minimum = -0.37939601583180643
+maximum = 0.8966566859229345
+ageRestriction = -0.0784362413976051
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_1rftr"]
+resource_name = "DropOffAtNestGene - 0.85462398640992"
+script = ExtResource("7_0pksr")
+multiplier = 0.8546239864099234
+minimum = 0.6172681698072096
+maximum = 0.5579207796884205
+ageRestriction = -0.12297643674644222
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_c5j4h"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 31,
+"HP": 95,
+"SP": 104,
+"SpA": 31,
+"SpD": 30
+})
+originParts = [Array[String](["HP", "ATK", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7593976, 1, 0.97526115, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_btvna"), SubResource("Resource_q0gpb"), SubResource("Resource_v5wt4"), SubResource("Resource_hdigb"), SubResource("Resource_jy68v"), SubResource("Resource_1rftr")])
+
+[sub_resource type="Resource" id="Resource_s27p0"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 26
+DEF = 31
+SpA = 31
+SpD = 30
+SP = 101
+
+[sub_resource type="Resource" id="Resource_u1uet"]
+resource_name = "BasicMateGene - 3.00730715970137"
+script = ExtResource("3_cop2c")
+multiplier = 3.007307159701365
+minimum = 0.0520135367356063
+maximum = 0.8951609199425709
+ageRestriction = -0.34932318832297893
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_k7m0v"]
+resource_name = "NestGene - 1.1224230271316"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1224230271315958
+minimum = -0.08127946882229864
+maximum = 0.9349288015541439
+ageRestriction = 0.1818330711510267
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_chxyt"]
+resource_name = "NestDestroyingGene - 1.04570176216505"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0457017621650477
+minimum = 0.05587643677049599
+maximum = 0.8378853408479977
+ageRestriction = 0.12614373010056815
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_gygpt"]
+resource_name = "PickupFoodGene - 7.00664284032628"
+script = ExtResource("6_7fnel")
+multiplier = 7.006642840326283
+minimum = 0.07663968678422954
+maximum = 1.0134600886511818
+ageRestriction = 0.17470365542435415
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_pojs6"]
+resource_name = "DropOffAtNestGene - 0.85745256669503"
+script = ExtResource("7_0pksr")
+multiplier = 0.8574525666950276
+minimum = 1.051716989453371
+maximum = 1.008796732136892
+ageRestriction = 0.2122733325120761
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_ev1y8"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 43,
+"HP": 113,
+"SP": 92,
+"SpA": 30,
+"SpD": 17
+})
+originParts = [Array[String](["HP", "SpA", "SpD"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(1, 0.7418709, 0.2554559, 1)
+typings = Array[int]([2])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_u1uet"), SubResource("Resource_k7m0v"), SubResource("Resource_chxyt"), SubResource("Resource_gygpt"), SubResource("Resource_pojs6")])
+
+[sub_resource type="Resource" id="Resource_tomun"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 24
+DEF = 41
+SpA = 26
+SpD = 30
+SP = 90
+
+[sub_resource type="Resource" id="Resource_5ataj"]
+resource_name = "BasicHuntingGene - 1.39024103566836"
+script = ExtResource("2_8otq5")
+multiplier = 1.3902410356683568
+minimum = 0.31453811061627013
+maximum = 1.0229868676240452
+ageRestriction = 0.009508174579926684
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_qnbvn"]
+resource_name = "BasicMateGene - 2.96611297545741"
+script = ExtResource("3_cop2c")
+multiplier = 2.9661129754574116
+minimum = -0.0017652800905673394
+maximum = 0.8488454525881923
+ageRestriction = -0.34302925853500627
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_0ick0"]
+resource_name = "NestGene - 1.13679723338264"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1367972333826424
+minimum = -0.2405393981191501
+maximum = 0.9644903328471051
+ageRestriction = 0.2710220986212402
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_3s72q"]
+resource_name = "NestDestroyingGene - 1.00835185221844"
+script = ExtResource("5_qhn4i")
+multiplier = 1.0083518522184385
+minimum = 0.02623445819425191
+maximum = 1.0766299222308735
+ageRestriction = -0.35765619235910284
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_75yp5"]
+resource_name = "PickupFoodGene - 7.23934013354606"
+script = ExtResource("6_7fnel")
+multiplier = 7.23934013354606
+minimum = 0.03039964488349653
+maximum = 1.0559511346139159
+ageRestriction = 0.039595155356966616
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_b4bff"]
+resource_name = "DropOffAtNestGene - 1.04029710899845"
+script = ExtResource("7_0pksr")
+multiplier = 1.0402971089984527
+minimum = 0.7100220014261656
+maximum = 1.0990220082440607
+ageRestriction = -0.06864763736283588
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_wc86r"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 21,
+"DEF": 30,
+"HP": 77,
+"SP": 98,
+"SpA": 31,
+"SpD": 23
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.7651919, 0.15660739, 1, 1)
+typings = Array[int]([5])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_5ataj"), SubResource("Resource_qnbvn"), SubResource("Resource_0ick0"), SubResource("Resource_3s72q"), SubResource("Resource_75yp5"), SubResource("Resource_b4bff")])
+
+[sub_resource type="Resource" id="Resource_guc0e"]
+script = ExtResource("9_abv8i")
+HP = 74
+ATK = 22
+DEF = 33
+SpA = 30
+SpD = 24
+SP = 98
+
+[sub_resource type="Resource" id="Resource_cqq0v"]
+resource_name = "BasicHuntingGene - 1.57011470821875"
+script = ExtResource("2_8otq5")
+multiplier = 1.5701147082187537
+minimum = 0.18188476593675557
+maximum = 1.1557255771790131
+ageRestriction = -0.20793191120753135
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_e6bxh"]
+resource_name = "BasicMateGene - 2.88233714623013"
+script = ExtResource("3_cop2c")
+multiplier = 2.882337146230128
+minimum = 0.22097496033999228
+maximum = 0.9372507829680227
+ageRestriction = 0.13301330974101389
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_ctu24"]
+resource_name = "NestGene - 0.75019058338648"
+script = ExtResource("4_qr5rv")
+multiplier = 0.7501905833864833
+minimum = 0.008405307353899855
+maximum = 0.7656059131153586
+ageRestriction = 0.06888318448281823
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_81sst"]
+resource_name = "NestDestroyingGene - 1.11753102582258"
+script = ExtResource("5_qhn4i")
+multiplier = 1.1175310258225792
+minimum = 0.3850919188480898
+maximum = 0.9125009921353584
+ageRestriction = 0.1112583125166997
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_sx0uj"]
+resource_name = "PickupFoodGene - 6.83639948866596"
+script = ExtResource("6_7fnel")
+multiplier = 6.836399488665958
+minimum = -0.13958981087034006
+maximum = 1.4583550124357871
+ageRestriction = 0.23391662874932864
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_7lurh"]
+resource_name = "DropOffAtNestGene - 1.23967004537139"
+script = ExtResource("7_0pksr")
+multiplier = 1.239670045371394
+minimum = 0.5070341607959983
+maximum = 0.8199881854674013
+ageRestriction = 0.26163281934993926
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_aq7jt"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 26,
+"DEF": 50,
+"HP": 88,
+"SP": 95,
+"SpA": 30,
+"SpD": 26
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["SpD", "SP", "HP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+color = Color(0.7310095, 1, 0.9216919, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_cqq0v"), SubResource("Resource_e6bxh"), SubResource("Resource_ctu24"), SubResource("Resource_81sst"), SubResource("Resource_sx0uj"), SubResource("Resource_7lurh")])
+
+[sub_resource type="Resource" id="Resource_ngin2"]
+script = ExtResource("9_abv8i")
+HP = 87
+ATK = 28
+DEF = 45
+SpA = 32
+SpD = 28
+SP = 91
+
+[sub_resource type="Resource" id="Resource_xj4hn"]
+resource_name = "BasicHuntingGene - 1.52331130737459"
+script = ExtResource("2_8otq5")
+multiplier = 1.5233113073745859
+minimum = -0.13013102644282684
+maximum = 0.9796488130581229
+ageRestriction = -0.20866418544689225
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_5dg3b"]
+resource_name = "BasicMateGene - 2.91708655518475"
+script = ExtResource("3_cop2c")
+multiplier = 2.9170865551847487
+minimum = 0.3612271544146216
+maximum = 1.0728793215007628
+ageRestriction = -0.03301540309695712
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_3yltt"]
+resource_name = "NestGene - 0.90697851765855"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9069785176585523
+minimum = 0.17429501394084637
+maximum = 1.0690968963623133
+ageRestriction = -0.2497228479827262
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_rvybg"]
+resource_name = "NestDestroyingGene - 0.96244087079673"
+script = ExtResource("5_qhn4i")
+multiplier = 0.9624408707967264
+minimum = -0.001266980548210131
+maximum = 1.1099486262849871
+ageRestriction = -0.167613316755591
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_axrrr"]
+resource_name = "PickupFoodGene - 7.21641586388911"
+script = ExtResource("6_7fnel")
+multiplier = 7.216415863889113
+minimum = -0.25066038506138333
+maximum = 0.9120392323838716
+ageRestriction = -0.14756264046978754
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_uiaxs"]
+resource_name = "DropOffAtNestGene - 0.80242797634686"
+script = ExtResource("7_0pksr")
+multiplier = 0.8024279763468595
+minimum = 0.86419873207142
+maximum = 0.9232691804279748
+ageRestriction = 0.1211687841273423
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_f3to4"]
+script = ExtResource("8_xndhv")
+previousSpecies = -5
+originStats = Dictionary[String, int]({
+"ATK": 31,
+"DEF": 41,
+"HP": 102,
+"SP": 100,
+"SpA": 19,
+"SpD": 28
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(1, 0.97970986, 0.995957, 1)
+typings = Array[int]([3])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_xj4hn"), SubResource("Resource_5dg3b"), SubResource("Resource_3yltt"), SubResource("Resource_rvybg"), SubResource("Resource_axrrr"), SubResource("Resource_uiaxs")])
+
+[sub_resource type="Resource" id="Resource_bsl15"]
+script = ExtResource("9_abv8i")
+HP = 93
+ATK = 30
+DEF = 45
+SpA = 29
+SpD = 28
+SP = 87
+
+[sub_resource type="Resource" id="Resource_mhjs8"]
+resource_name = "BasicHuntingGene - 1.49728953956588"
+script = ExtResource("2_8otq5")
+multiplier = 1.497289539565879
+minimum = 0.028041651487900845
+maximum = 1.0642716201211937
+ageRestriction = 0.06324099409868389
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_c6u7d"]
+resource_name = "BasicMateGene - 2.74133224171927"
+script = ExtResource("3_cop2c")
+multiplier = 2.741332241719272
+minimum = -0.18708785547029266
+maximum = 0.9520902118125618
+ageRestriction = -0.13538925990860806
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_y6jr6"]
+resource_name = "NestGene - 1.09062057625651"
+script = ExtResource("4_qr5rv")
+multiplier = 1.0906205762565064
+minimum = 0.047661520662213464
+maximum = 0.6366456145151191
+ageRestriction = 0.29663206604220066
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_4b54l"]
+resource_name = "NestDestroyingGene - 0.83862288103056"
+script = ExtResource("5_qhn4i")
+multiplier = 0.8386228810305624
+minimum = 0.2441858803424325
+maximum = 1.2013779789360899
+ageRestriction = -0.013809070897894293
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_vx032"]
+resource_name = "PickupFoodGene - 7.02410084682068"
+script = ExtResource("6_7fnel")
+multiplier = 7.024100846820677
+minimum = 0.040705058335247804
+maximum = 0.660967464822837
+ageRestriction = 0.013142146078505404
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_opuif"]
+resource_name = "DropOffAtNestGene - 1.01851296973191"
+script = ExtResource("7_0pksr")
+multiplier = 1.0185129697319133
+minimum = 0.6466957678087674
+maximum = 0.7495703445011079
+ageRestriction = 0.040172712931055135
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_8blel"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 24,
+"DEF": 53,
+"HP": 101,
+"SP": 104,
+"SpA": 26,
+"SpD": 27
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SP", "SpD"])]
+diet = 2
+color = Color(1, 0.9427573, 0.9431602, 1)
+typings = Array[int]([4])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_mhjs8"), SubResource("Resource_c6u7d"), SubResource("Resource_y6jr6"), SubResource("Resource_4b54l"), SubResource("Resource_vx032"), SubResource("Resource_opuif")])
+
+[sub_resource type="Resource" id="Resource_uwmgo"]
+script = ExtResource("9_abv8i")
+HP = 94
+ATK = 21
+DEF = 53
+SpA = 26
+SpD = 27
+SP = 106
+
+[sub_resource type="Resource" id="Resource_i21ug"]
+resource_name = "BasicHuntingGene - 1.31972541656731"
+script = ExtResource("2_8otq5")
+multiplier = 1.3197254165673122
+minimum = 0.2375528802144097
+maximum = 1.0456854127548707
+ageRestriction = -0.0394452069149733
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_3hthe"]
+resource_name = "BasicMateGene - 3.04337069157526"
+script = ExtResource("3_cop2c")
+multiplier = 3.043370691575255
+minimum = -0.07086975824548501
+maximum = 0.8157614403595771
+ageRestriction = -0.3862451816124562
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_p0hh2"]
+resource_name = "NestGene - 1.15080826987728"
+script = ExtResource("4_qr5rv")
+multiplier = 1.1508082698772784
+minimum = -0.20759995537459425
+maximum = 0.8786137029113827
+ageRestriction = 0.37783625630429585
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_ndo24"]
+resource_name = "NestDestroyingGene - 1.15143079231619"
+script = ExtResource("5_qhn4i")
+multiplier = 1.1514307923161917
+minimum = -0.04985857489059371
+maximum = 1.1254644191074241
+ageRestriction = -0.4515855441283452
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_iyion"]
+resource_name = "PickupFoodGene - 7.07079775105343"
+script = ExtResource("6_7fnel")
+multiplier = 7.070797751053432
+minimum = 0.10772072150866205
+maximum = 0.995512530783673
+ageRestriction = -0.008227971902989198
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_qw3y2"]
+resource_name = "DropOffAtNestGene - 1.06265940123458"
+script = ExtResource("7_0pksr")
+multiplier = 1.0626594012345763
+minimum = 0.5660238696180092
+maximum = 1.1032401725118863
+ageRestriction = -0.15188956373522228
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_gm7da"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 23,
+"DEF": 33,
+"HP": 69,
+"SP": 94,
+"SpA": 27,
+"SpD": 19
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+color = Color(0.33729738, 0.55254036, 1, 1)
+typings = Array[int]([4])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_i21ug"), SubResource("Resource_3hthe"), SubResource("Resource_p0hh2"), SubResource("Resource_ndo24"), SubResource("Resource_iyion"), SubResource("Resource_qw3y2")])
+
+[sub_resource type="Resource" id="Resource_7vp53"]
+script = ExtResource("9_abv8i")
+HP = 77
+ATK = 22
+DEF = 32
+SpA = 29
+SpD = 23
+SP = 95
+
+[sub_resource type="Resource" id="Resource_agc2g"]
+resource_name = "BasicHuntingGene - 1.57803345266378"
+script = ExtResource("2_8otq5")
+multiplier = 1.5780334526637776
+minimum = -0.07022298122500181
+maximum = 0.9328876146790742
+ageRestriction = -0.10706109415560802
+metadata/_custom_type_script = "uid://dik3rlumbu1em"
+
+[sub_resource type="Resource" id="Resource_ysq5y"]
+resource_name = "BasicMateGene - 2.74050910076849"
+script = ExtResource("3_cop2c")
+multiplier = 2.740509100768488
+minimum = 0.48973355088395765
+maximum = 1.0653840751525294
+ageRestriction = 0.07312585787878152
+metadata/_custom_type_script = "uid://b7avj5tkibsm1"
+
+[sub_resource type="Resource" id="Resource_ipsie"]
+resource_name = "NestGene - 0.91907464165648"
+script = ExtResource("4_qr5rv")
+multiplier = 0.9190746416564788
+minimum = 0.13788271689770398
+maximum = 1.1641773076144508
+ageRestriction = -0.1781901110755991
+metadata/_custom_type_script = "uid://b2ug6cy5obeye"
+
+[sub_resource type="Resource" id="Resource_400uf"]
+resource_name = "NestDestroyingGene - 0.8946374233727"
+script = ExtResource("5_qhn4i")
+multiplier = 0.8946374233726995
+minimum = -0.07508698176292188
+maximum = 1.2263798603139828
+ageRestriction = -0.24856507043751147
+metadata/_custom_type_script = "uid://csxdydupwwvui"
+
+[sub_resource type="Resource" id="Resource_4857t"]
+resource_name = "PickupFoodGene - 7.15510785423608"
+script = ExtResource("6_7fnel")
+multiplier = 7.155107854236082
+minimum = -0.30797289827181284
+maximum = 1.0327881999910038
+ageRestriction = -0.29492748961852483
+metadata/_custom_type_script = "uid://b2841htlhfmmj"
+
+[sub_resource type="Resource" id="Resource_rk3u8"]
+resource_name = "DropOffAtNestGene - 0.9917166892484"
+script = ExtResource("7_0pksr")
+multiplier = 0.9917166892483966
+minimum = 0.838368164048226
+maximum = 0.8369839253538802
+ageRestriction = 0.13919438757253705
+metadata/_custom_type_script = "uid://de1wnb5d6xfov"
+
+[sub_resource type="Resource" id="Resource_lvy7f"]
+script = ExtResource("8_xndhv")
+previousSpecies = 1
+originStats = Dictionary[String, int]({
+"ATK": 36,
+"DEF": 49,
+"HP": 100,
+"SP": 103,
+"SpA": 28,
+"SpD": 29
+})
+originParts = [Array[String](["HP", "ATK", "SpA"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"]), Array[String](["HP", "SpD", "SP"])]
+diet = 2
+color = Color(0.9365281, 0.8487322, 1, 1)
+typings = Array[int]([1])
+behaviors = Array[ExtResource("1_dyl82")]([SubResource("Resource_agc2g"), SubResource("Resource_ysq5y"), SubResource("Resource_ipsie"), SubResource("Resource_400uf"), SubResource("Resource_4857t"), SubResource("Resource_rk3u8")])
+
+[sub_resource type="Resource" id="Resource_t8t0w"]
+script = ExtResource("9_abv8i")
+HP = 100
+ATK = 36
+DEF = 49
+SpA = 28
+SpD = 29
+SP = 103
+
+[resource]
+script = ExtResource("10_lbe77")
+cachedHistory = [{
+0: {
+"averageBST": 280,
+"averageLevel": 8,
+"averagePart": SubResource("Resource_0qwx4"),
+"count": 3,
+"specieData": SubResource("Resource_yiypp")
+},
+1: {
+"averageBST": 319,
+"averageLevel": 10,
+"averagePart": SubResource("Resource_gkbwb"),
+"count": 12,
+"specieData": SubResource("Resource_0fr5b")
+},
+2: {
+"averageBST": 321,
+"averageLevel": 9,
+"averagePart": SubResource("Resource_rkqk5"),
+"count": 3,
+"specieData": SubResource("Resource_0ihg1")
+},
+3: {
+"averageBST": 311,
+"averageLevel": 13,
+"averagePart": SubResource("Resource_vmdr6"),
+"count": 6,
+"specieData": SubResource("Resource_61ull")
+},
+4: {
+"averageBST": 315,
+"averageLevel": 11,
+"averagePart": SubResource("Resource_1d0ru"),
+"count": 3,
+"specieData": SubResource("Resource_cr7mb")
+},
+5: {
+"averageBST": 305,
+"averageLevel": 9,
+"averagePart": SubResource("Resource_8kbil"),
+"count": 3,
+"specieData": SubResource("Resource_0n1c4")
+}
+}, {
+0: {
+"averageBST": 280,
+"averageLevel": 9,
+"averagePart": SubResource("Resource_cdji8"),
+"count": 3,
+"specieData": SubResource("Resource_v1hvo")
+},
+1: {
+"averageBST": 320,
+"averageLevel": 8,
+"averagePart": SubResource("Resource_5p65g"),
+"count": 6,
+"specieData": SubResource("Resource_o5nbi")
+},
+2: {
+"averageBST": 321,
+"averageLevel": 9,
+"averagePart": SubResource("Resource_i6byx"),
+"count": 2,
+"specieData": SubResource("Resource_4sdoj")
+},
+3: {
+"averageBST": 304,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_scbj7"),
+"count": 5,
+"specieData": SubResource("Resource_iocw5")
+},
+4: {
+"averageBST": 312,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_lyvpx"),
+"count": 3,
+"specieData": SubResource("Resource_evtms")
+},
+5: {
+"averageBST": 304,
+"averageLevel": 8,
+"averagePart": SubResource("Resource_m2v7g"),
+"count": 3,
+"specieData": SubResource("Resource_5an2i")
+}
+}, {
+0: {
+"averageBST": 282,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_pwfsl"),
+"count": 5,
+"specieData": SubResource("Resource_wiikb")
+},
+1: {
+"averageBST": 319,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_slnt4"),
+"count": 12,
+"specieData": SubResource("Resource_mto5s")
+},
+2: {
+"averageBST": 321,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_6ifh8"),
+"count": 4,
+"specieData": SubResource("Resource_bghxm")
+},
+3: {
+"averageBST": 304,
+"averageLevel": 8,
+"averagePart": SubResource("Resource_cxq8s"),
+"count": 5,
+"specieData": SubResource("Resource_nv0ow")
+},
+4: {
+"averageBST": 312,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_5ragy"),
+"count": 5,
+"specieData": SubResource("Resource_6vnvn")
+},
+5: {
+"averageBST": 314,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_cf6rm"),
+"count": 3,
+"specieData": SubResource("Resource_obnbg")
+}
+}, {
+0: {
+"averageBST": 283,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_3lky2"),
+"count": 5,
+"specieData": SubResource("Resource_so1nf")
+},
+1: {
+"averageBST": 316,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_sc3er"),
+"count": 16,
+"specieData": SubResource("Resource_jxxlr")
+},
+2: {
+"averageBST": 322,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_ymiyd"),
+"count": 5,
+"specieData": SubResource("Resource_1lb51")
+},
+3: {
+"averageBST": 304,
+"averageLevel": 8,
+"averagePart": SubResource("Resource_cqwqm"),
+"count": 5,
+"specieData": SubResource("Resource_7jbfr")
+},
+4: {
+"averageBST": 313,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_dqce2"),
+"count": 7,
+"specieData": SubResource("Resource_8e6bu")
+},
+5: {
+"averageBST": 304,
+"averageLevel": 4,
+"averagePart": SubResource("Resource_2nsrr"),
+"count": 1,
+"specieData": SubResource("Resource_i1nxf")
+},
+6: {
+"averageBST": 315,
+"averageLevel": 4,
+"averagePart": SubResource("Resource_pih8u"),
+"count": 1,
+"specieData": SubResource("Resource_xwe6t")
+},
+7: {
+"averageBST": 335,
+"averageLevel": 4,
+"averagePart": SubResource("Resource_ynnxw"),
+"count": 1,
+"specieData": SubResource("Resource_uiq8m")
+}
+}, {
+0: {
+"averageBST": 283,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_77nee"),
+"count": 7,
+"specieData": SubResource("Resource_ij6ll")
+},
+1: {
+"averageBST": 315,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_dbnb4"),
+"count": 17,
+"specieData": SubResource("Resource_rnxhn")
+},
+2: {
+"averageBST": 321,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_ryv7i"),
+"count": 6,
+"specieData": SubResource("Resource_gaddm")
+},
+3: {
+"averageBST": 301,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_ct702"),
+"count": 5,
+"specieData": SubResource("Resource_mv2vg")
+},
+4: {
+"averageBST": 312,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_yuhak"),
+"count": 10,
+"specieData": SubResource("Resource_syx0c")
+},
+6: {
+"averageBST": 315,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_6w0oc"),
+"count": 5,
+"specieData": SubResource("Resource_xkfp6")
+},
+7: {
+"averageBST": 333,
+"averageLevel": 3,
+"averagePart": SubResource("Resource_8ukr3"),
+"count": 1,
+"specieData": SubResource("Resource_umftj")
+}
+}, {
+0: {
+"averageBST": 284,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_napjr"),
+"count": 5,
+"specieData": SubResource("Resource_14bxq")
+},
+1: {
+"averageBST": 316,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_2afhv"),
+"count": 14,
+"specieData": SubResource("Resource_k17yf")
+},
+2: {
+"averageBST": 319,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_5fj4o"),
+"count": 5,
+"specieData": SubResource("Resource_0a22n")
+},
+3: {
+"averageBST": 305,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_upgqk"),
+"count": 11,
+"specieData": SubResource("Resource_g38pg")
+},
+4: {
+"averageBST": 314,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_h3sqj"),
+"count": 14,
+"specieData": SubResource("Resource_tgqsl")
+},
+6: {
+"averageBST": 313,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_soici"),
+"count": 10,
+"specieData": SubResource("Resource_atep1")
+},
+7: {
+"averageBST": 330,
+"averageLevel": 4,
+"averagePart": SubResource("Resource_g3amt"),
+"count": 4,
+"specieData": SubResource("Resource_t3cl7")
+},
+8: {
+"averageBST": 272,
+"averageLevel": 4,
+"averagePart": SubResource("Resource_j8ua6"),
+"count": 3,
+"specieData": SubResource("Resource_yawfn")
+}
+}, {
+0: {
+"averageBST": 284,
+"averageLevel": 7,
+"averagePart": SubResource("Resource_guc0e"),
+"count": 4,
+"specieData": SubResource("Resource_wc86r")
+},
+1: {
+"averageBST": 316,
+"averageLevel": 8,
+"averagePart": SubResource("Resource_nxpri"),
+"count": 12,
+"specieData": SubResource("Resource_0thxt")
+},
+2: {
+"averageBST": 313,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_bsl15"),
+"count": 2,
+"specieData": SubResource("Resource_f3to4")
+},
+3: {
+"averageBST": 306,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_tomun"),
+"count": 15,
+"specieData": SubResource("Resource_ev1y8")
+},
+4: {
+"averageBST": 313,
+"averageLevel": 6,
+"averagePart": SubResource("Resource_s27p0"),
+"count": 21,
+"specieData": SubResource("Resource_c5j4h")
+},
+6: {
+"averageBST": 313,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_ngin2"),
+"count": 17,
+"specieData": SubResource("Resource_aq7jt")
+},
+7: {
+"averageBST": 330,
+"averageLevel": 5,
+"averagePart": SubResource("Resource_uwmgo"),
+"count": 5,
+"specieData": SubResource("Resource_8blel")
+},
+8: {
+"averageBST": 280,
+"averageLevel": 4,
+"averagePart": SubResource("Resource_7vp53"),
+"count": 7,
+"specieData": SubResource("Resource_gm7da")
+},
+9: {
+"averageBST": 345,
+"averageLevel": 3,
+"averagePart": SubResource("Resource_t8t0w"),
+"count": 1,
+"specieData": SubResource("Resource_lvy7f")
+}
+}]
+timePerSample = 240

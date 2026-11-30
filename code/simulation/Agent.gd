@@ -890,4 +890,3 @@ func battle(target : Agent) -> void:
 		target.expPoints += level/7.0
 		if target.dietType in [Diets.Carnivore,Diets.Omnivore]:
 			target.energy = 1
-			

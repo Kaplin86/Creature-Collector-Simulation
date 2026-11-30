@@ -92,12 +92,7 @@ func doStarterPrompt():
 	for I in %StartersArea.get_children(): I.queue_free()
 	for I in choices:
 		var newButton = Button.new()
-		var properTypingSegment = ""
-		for C in I.getTyping():
-			properTypingSegment += ","
-			properTypingSegment += str(GlobalVars.Typings.find_key(C))
-		properTypingSegment = properTypingSegment.erase(0,1)
-		newButton.text = "starter choice #" + str(choices.find(I)) + "\nSpecies #" + str(I.species) + "\nTypings: " + properTypingSegment
+		newButton.text = "starter choice #" + str(choices.find(I)) + "\nSpecies #" + str(I.species) + "\nTypings: "
 		newButton.expand_icon = true
 		newButton.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		newButton.vertical_icon_alignment = VERTICAL_ALIGNMENT_TOP
@@ -109,7 +104,11 @@ func doStarterPrompt():
 		var texture = viewport.get_texture()
 		
 		newButton.icon = texture
-		%StartersArea.add_child(newButton)
+		var LargerColumn = VBoxContainer.new()
+		%StartersArea.add_child(LargerColumn)
+		LargerColumn.add_child(newButton)
+		LargerColumn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		
 		newButton.pressed.connect(
 			func():
 				$Starters.visible = false
@@ -118,6 +117,22 @@ func doStarterPrompt():
 				render(%PlayerCharacter)
 				#doBattle(%PlayerCharacter, get_tree().get_nodes_in_group("creature").pick_random())
 		)
+		
+		var typingStore = HBoxContainer.new()
+		typingStore.custom_minimum_size.y = 30
+		LargerColumn.add_child(typingStore)
+		typingStore.alignment = BoxContainer.ALIGNMENT_CENTER
+		typingStore.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		typingStore.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		typingStore.size_flags_stretch_ratio = 0.25
+		for C in I.getTyping():
+			var newIcon = TextureRect.new()
+			newIcon.texture = load("res://art/typings/"+str(C)+".png")
+			#newIcon.size_flags_horizontal = Control.SIZE_EXPAND
+			newIcon.expand_mode = TextureRect.EXPAND_FIT_WIDTH_PROPORTIONAL
+			
+			newIcon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+			typingStore.add_child(newIcon)
 
 var currentAlly : Agent # the current ally in battle
 var currentEnemy : Agent
@@ -210,6 +225,7 @@ func _attack_battle_press():
 		var newButton = Button.new()
 		$Battle/Moves.add_child(newButton)
 		newButton.text = I.name
+		newButton.icon = load("res://art/typings/"+str(I.typing)+".png")
 		newButton.pressed.connect(
 			func():
 				var move : Move = I
@@ -245,13 +261,17 @@ func attemptToCatch(agent : Agent):
 
 func _capture_battle():
 	$Battle/BasicButtons.visible = false
-	var catch = attemptToCatch(currentAlly)
+	var catch = attemptToCatch(currentEnemy)
 	await get_tree().create_timer(1).timeout
 	if catch:
 		$Battle.visible = false
 		inBattle = false
 		currentEnemy.get_parent().remove_child(currentEnemy)
-		%PlayerCharacter.addToParty(currentEnemy)
+		if %PlayerCharacter.party.size() >= 4:
+			GlobalVars.playerBox.append(currentEnemy)
+		else:
+			%PlayerCharacter.addToParty(currentEnemy)
+		
 		get_tree().paused = false
 		render(%PlayerCharacter)
 	else:

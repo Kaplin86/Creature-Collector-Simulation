@@ -299,7 +299,7 @@ radius = 0.8330078
 
 [node name="Node3D" type="Node3D" unique_id=415339642]
 script = ExtResource("1_s80ek")
-startingTreeCount = 500
+startingTreeCount = 300
 basicBodyPart = Array[ExtResource("2_3e45q")]([SubResource("Resource_yfoyy"), SubResource("Resource_y1ygo"), SubResource("Resource_8x4oj"), SubResource("Resource_72off"), SubResource("Resource_bvgn5")])
 startingGenes = Array[ExtResource("3_dxu0k")]([SubResource("Resource_e02ve"), SubResource("Resource_jcwse"), SubResource("Resource_fei7e"), SubResource("Resource_a5t8r"), SubResource("Resource_pa1np"), SubResource("Resource_ggqyc")])
 sizeX = 500
@@ -492,7 +492,6 @@ custom_minimum_size = Vector2(0, 125.595)
 layout_mode = 2
 
 [node name="Starters" type="Panel" parent="PlayerUI" unique_id=484320713]
-visible = false
 anchors_preset = -1
 anchor_left = 0.20572917
 anchor_top = 0.20100309
@@ -568,6 +567,7 @@ offset_transform_enabled = true
 expand_mode = 2
 
 [node name="BasicButtons" type="HBoxContainer" parent="PlayerUI/Battle" unique_id=1856005139]
+texture_filter = 1
 layout_mode = 0
 offset_left = 780.0
 offset_top = 572.0
