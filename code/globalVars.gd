@@ -116,5 +116,40 @@ var geneProcessingSamples = {}
 var geneUsingSamples = {}
 var matingGeneSamples = {}
 var readySamples = {}
+var speciesHandler = null
 
 var playerBox : Array[Agent] = []
+
+func createAgentViewport(agent : Agent, rotating = false, forcerotation = Vector3.ZERO, position = Vector3.INF) -> SubViewport:
+	var newViewport = SubViewport.new()
+	newViewport.own_world_3d = true
+	newViewport.transparent_bg = true
+	var newWorldEnvoironmetn = WorldEnvironment.new()
+	newWorldEnvoironmetn.environment = load("res://misc/enviornment.tres")
+	newViewport.add_child(newWorldEnvoironmetn)
+	var cam = Camera3D.new()
+	newViewport.add_child(cam)
+	
+	var newAgent = agent.duplicate()
+	newAgent._doReady = false
+	newAgent.process_mode = Node.PROCESS_MODE_DISABLED
+	newViewport.add_child(newAgent)
+	newAgent.visualGenerator = CreatureGeneratorNode.new()
+	newAgent.visualGenerator.surfaceMaterial.albedo_color = speciesHandler.Species[newAgent.species].color
+	newAgent.doVisual()
+	newAgent.position = Vector3(0,-1,-5)
+	
+	if forcerotation != Vector3.ZERO:
+		newAgent.rotation = forcerotation
+	
+	if position != Vector3.INF:
+		newAgent.position = position
+	
+	if rotating:
+		var spin = Node3D.new()
+		spin.position = newAgent.position
+		newViewport.add_child(spin)
+		newAgent.reparent(spin)
+		spin.set_script(load("res://code/UI/selfRotate.gd"))
+	
+	return newViewport

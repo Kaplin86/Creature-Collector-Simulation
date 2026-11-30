@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://qp1l0a00d7q7"]
 
 [ext_resource type="Script" uid="uid://b3bb2mh70ookc" path="res://code/UI/agentDisplayBattle.gd" id="1_y4act"]
+[ext_resource type="Texture2D" uid="uid://c7jdc6yjbpnok" path="res://art/typings/0.png" id="2_w1uqo"]
 
 [node name="PanelContainer" type="PanelContainer" unique_id=456493762]
 anchors_preset = 15
@@ -16,6 +17,25 @@ layout_mode = 2
 [node name="Row1" type="HBoxContainer" parent="VBoxContainer" unique_id=387391706]
 layout_mode = 2
 size_flags_vertical = 3
+
+[node name="TypingContainer" type="HBoxContainer" parent="VBoxContainer/Row1" unique_id=1228978591]
+layout_mode = 2
+
+[node name="Typing1" type="TextureRect" parent="VBoxContainer/Row1/TypingContainer" unique_id=1276918850]
+texture_filter = 1
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2_w1uqo")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="Typing2" type="TextureRect" parent="VBoxContainer/Row1/TypingContainer" unique_id=542048329]
+texture_filter = 1
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("2_w1uqo")
+expand_mode = 3
+stretch_mode = 4
 
 [node name="NAME" type="Label" parent="VBoxContainer/Row1" unique_id=459890893]
 layout_mode = 2

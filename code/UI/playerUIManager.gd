@@ -6,7 +6,7 @@ func render(player : Player):
 		var container = SubViewportContainer.new()
 		container.stretch = true
 		container.custom_minimum_size = Vector2(0,%PartyArea.size.x)
-		var newViewport = createAgentViewport(creature,true)
+		var newViewport = GlobalVars.createAgentViewport(creature,true)
 		container.add_child(newViewport)
 		%PartyArea.add_child(container)
 		var newBar = ProgressBar.new()
@@ -22,37 +22,7 @@ signal turnOver #emit when the enemy is supposed to act
 func _ready():
 	$Battle.visible = false
 
-func createAgentViewport(agent : Agent, rotating = false, forcerotation = Vector3.ZERO, position = Vector3.INF) -> SubViewport:
-	var newViewport = SubViewport.new()
-	newViewport.own_world_3d = true
-	newViewport.transparent_bg = true
-	newViewport.add_child($"../WorldEnvironment".duplicate())
-	var cam = Camera3D.new()
-	newViewport.add_child(cam)
-	
-	var newAgent = agent.duplicate()
-	newAgent._doReady = false
-	newAgent.process_mode = Node.PROCESS_MODE_DISABLED
-	newViewport.add_child(newAgent)
-	newAgent.visualGenerator = CreatureGeneratorNode.new()
-	newAgent.visualGenerator.surfaceMaterial.albedo_color = %SpeciesHandler.Species[newAgent.species].color
-	newAgent.doVisual()
-	newAgent.position = Vector3(0,-1,-5)
-	
-	if forcerotation != Vector3.ZERO:
-		newAgent.rotation = forcerotation
-	
-	if position != Vector3.INF:
-		newAgent.position = position
-	
-	if rotating:
-		var spin = Node3D.new()
-		spin.position = newAgent.position
-		newViewport.add_child(spin)
-		newAgent.reparent(spin)
-		spin.set_script(load("res://code/UI/selfRotate.gd"))
-	
-	return newViewport
+
 
 func doStarterPrompt():
 	var choices : Array[Agent] = []
@@ -98,7 +68,7 @@ func doStarterPrompt():
 		newButton.vertical_icon_alignment = VERTICAL_ALIGNMENT_TOP
 		newButton.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		newButton.size_flags_vertical = Control.SIZE_EXPAND_FILL
-		var viewport = createAgentViewport(I,true)
+		var viewport = GlobalVars.createAgentViewport(I,true)
 		viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 		newButton.add_child(viewport)
 		var texture = viewport.get_texture()
@@ -149,9 +119,9 @@ func doBattle(player : Player, enemy : Agent):
 	currentEnemy = enemy
 	$Battle.visible = true
 	$Battle.visible = true
-	var allyviewport = createAgentViewport(currentAlly,false,Vector3(0,deg_to_rad(-60),0),Vector3(0,-1,-5))
+	var allyviewport = GlobalVars.createAgentViewport(currentAlly,false,Vector3(0,deg_to_rad(-60),0),Vector3(0,-1,-5))
 	add_child(allyviewport)
-	var enemyviewport = createAgentViewport(enemy,false,Vector3(0,deg_to_rad(170),0),Vector3(0,-1,-5))
+	var enemyviewport = GlobalVars.createAgentViewport(enemy,false,Vector3(0,deg_to_rad(170),0),Vector3(0,-1,-5))
 	add_child(enemyviewport)
 	$Battle/Ally.texture = allyviewport.get_texture()
 	$Battle/Foe.texture = enemyviewport.get_texture()
@@ -286,7 +256,7 @@ func _switch_battle():
 	
 	for I in currentPlayer.party:
 		var newButton : Button = Button.new()
-		var viewport = createAgentViewport(I,true)
+		var viewport = GlobalVars.createAgentViewport(I,true)
 		viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 		newButton.add_child(viewport)
 		newButton.icon = viewport.get_texture()
@@ -297,7 +267,7 @@ func _switch_battle():
 		newButton.pressed.connect( func():
 				currentAlly = I
 				$Battle/CharactersToSwitch.visible = false
-				var allyviewport = createAgentViewport(currentAlly,false,Vector3(0,deg_to_rad(-60),0),Vector3(0,-1,-5))
+				var allyviewport = GlobalVars.createAgentViewport(currentAlly,false,Vector3(0,deg_to_rad(-60),0),Vector3(0,-1,-5))
 				add_child(allyviewport)
 				var tween = create_tween()
 				tween.tween_property($Battle/Ally,"modulate",Color.TRANSPARENT,1)

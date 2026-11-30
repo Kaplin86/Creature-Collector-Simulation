@@ -141,3 +141,6 @@ func checkChildIfNewSpecies(check : Agent, parentSpecies : int) -> int:
 		return closestSpecies
 	
 	return AddSpecies(check, parentSpecies)
+
+func _ready():
+	GlobalVars.speciesHandler = self
